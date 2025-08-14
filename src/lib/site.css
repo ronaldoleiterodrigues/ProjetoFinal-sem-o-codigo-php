@@ -1,0 +1,226 @@
+.banner{
+    width: 100%;
+    height: 450px;
+    background-size: cover;
+    background-image: url('../lib/img/banner.jpg');
+}
+.balao{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: burlywood;
+    margin-top: -20px;
+}
+.img-produto{
+    transition:0.45s ease-in-out;
+}
+.img-produto:hover{
+    transform: scale(1.1);
+}
+/* CARRINHO DE COMPRAR */
+.carrinho {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.box-6 {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+}
+
+thead {
+    background-color: #007bff;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.logo-60 {
+    width: 60px;
+    height: auto;
+}
+
+.total-label {
+    font-weight: bold;
+}
+
+.total-value {
+    font-size: 1.5em;
+    color: #007bff;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 10px 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+}
+
+.bg-p1-amarelo {
+    background-color: #ffc107;
+}
+
+.btn-action {
+    color: #dc3545;
+    font-size: 18px;
+}
+
+.btn-action:hover {
+    color: #c82333;
+}
+footer{
+    /* position: fixed;
+    bottom: 0; */
+    background-color: rgb(235, 235, 235);
+    width: 100%;
+    height: 60px;
+}
+/* == =========================================================================================
+                           CARRINHO FINALIZAÇÃO DE COMPRAS 
+============================================================================================== = */
+
+/* Resetando estilos para garantir uma aparência consistente */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Container principal da página */
+.container-car {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Cabeçalho de detalhes da compra */
+.header-car {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header-car h3 {
+    font-size: 28px;
+    color: #333;
+}
+
+.header-car p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* Estilo dos itens no carrinho */
+.itens-carrinho h4 {
+    font-size: 24px;
+    color: #16a085;
+    margin-bottom: 10px;
+}
+
+.itens-carrinho .item {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.itens-carrinho .item p {
+    font-size: 16px;
+    color: #666;
+}
+
+.total-compra {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #e74c3c;
+    text-align: center;
+}
+
+.total-compra p {
+    margin-bottom: 10px;
+}
+
+/* Botões */
+.btn-car {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 18px;
+    text-align: center;
+    background-color: #16a085;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.btn-cra:hover {
+    background-color: #1abc9c;
+}
+
+.finaliza-pedido {
+    background-color: #e74c3c;
+}
+
+.finaliza-pedido:hover {
+    background-color: #c0392b;
+}
+
+/* Estilo para link de forma de pagamento */
+.itens-carrinho p {
+    font-size: 16px;
+    color: #555;
+    text-align: center;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .container-car {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .header-car h3 {
+        font-size: 24px;
+    }
+
+    .itens-carrinho h4 {
+        font-size: 22px;
+    }
+
+    .itens-carrinho .item p,
+    .total-compra p {
+        font-size: 14px;
+    }
+
+    .btn-car {
+        font-size: 16px;
+    }
+}
